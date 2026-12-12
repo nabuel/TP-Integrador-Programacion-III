@@ -24,4 +24,5 @@ El front-end era una aplicación web que imitaba el comportamiento de un tótem 
 | `backend/src/views/` | |
 
 ### Funcionalidad mínima
+
 <!-- TODO: rellenar con info -->
