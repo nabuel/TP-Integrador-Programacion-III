@@ -29,3 +29,7 @@ El front-end era una aplicación web que imitaba el comportamiento de un tótem 
 ### Funcionalidad mínima
 
 <!-- TODO: rellenar con info -->
+
+### ¿De qué manera utilizamos la IA?
+
+<!-- TODO: rellenar con info -->
