@@ -1,7 +1,7 @@
 ## Índice
 1. [Contexto](#contexto)
 2. [Funcionalidad mínima](#funcionalidad-mínima)
-3. [Uso de IA](#¿de-que-manera-utilizamos-la-IA?)
+3. [Uso de IA](#de-qué-manera-utilizamos-la-ia)
 
 ### Contexto
 Trabajo práctico académico. Había que hacer dos proyectos: uno front-end y uno back-end.
