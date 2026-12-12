@@ -10,6 +10,9 @@ El front-end era una aplicación web que imitaba el comportamiento de un tótem 
 
 <!-- TODO: rellenar con info -->
 
+<!-- https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables -->
+
+
 | Directorio | Qué función cumple |
 |---|---|
 | `backend/` | Carpeta raiz del proyecto, alojamos la carpeta `src` donde va el codigo fuente y a su mismo nivel, el archivo main `index.js` y demas archivos de configuracion. |
