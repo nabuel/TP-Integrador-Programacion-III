@@ -1,5 +1,11 @@
-### Consigna del trabajo: [Ver](docs/consigna.md)
+## Indice
+1. [Contexto](#1.-contexto)
+2. [Funcionalidad minima](#funcionabilidad-minima)
 
-### Tablero de Scrum: [Ver](https://trello.com/invite/b/6ae512eb99858263760ee4b9/ATTIb0e9d89060df1898439e85ce9bb6ce9d79F0B2D1/tp-integrador-prog-iii)
+### Contexto
+Trabajo practico academico. Habia que hacer dos proyectos: uno front-end y uno back-end. 
+El front-end era una aplicacion web que imitaba el comportamiento de un totem de autoservicio, como por ejemplo el de Mostaza o Mc Donalds, mientras que el back-end era un programa de servidor que recibia, procesaba y servia los datos que ibamos a consumir o utilizar desde el front-end.
 
-### BD con datos: [Descargar](docs/tp_integrador.sql)
+### Funcionabilidad minima
+<!-- TODO rellenar con info >
+
